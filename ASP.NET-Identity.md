@@ -91,3 +91,5 @@ public ActionResult LogOff()
 The highlighted code above shows the OWIN AuthenticationManager.SignOut method. This is analogous to FormsAuthentication.SignOut method used by the FormsAuthentication module in Web Forms.
 # **Components of ASP.NET Identity**
 The diagram below shows the components of the ASP.NET Identity system (select on this or on the diagram to enlarge it). The packages in green make up the ASP.NET Identity system. All the other packages are dependencies which are needed to use the ASP.NET Identity system in ASP.NET applications.The following is a brief description of the NuGet packages not mentioned previously: ![](https://docs.microsoft.com/en-us/aspnet/identity/overview/getting-started/introduction-to-aspnet-identity/_static/image5.png)Microsoft.Owin.Security.CookiesMiddleware that enables an application to use cookie based authentication, similar to ASP.NET's Forms Authentication.EntityFrameworkEntity Framework is Microsoft's recommended data access technology for relational databases.
+
+Resources: https://docs.microsoft.com/en-us/aspnet/identity/overview/getting-started/aspnet-identity-recommended-resources
